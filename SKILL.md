@@ -135,7 +135,7 @@ show_github_stats = true        # stars/forks in header
 commit_style = "concise"        # AI commit style
 message_box_style = "box"       # box/double_line/title_box/gutter
 ai_provider = "claude"          # explore AI provider
-ai_model = "claude-3-sonnet"    # explore AI model
+ai_model = "claude-sonnet-4-6"  # explore AI model
 stale_branch_days = 30          # days before branch is stale
 ignore_files = ["*.local"]      # global never-stage patterns
 ```
